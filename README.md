@@ -29,10 +29,3 @@ Built with **Flutter** and **Firebase** for a seamless admin–member experience
 
 ---
 
-## ⚙️ Setup
-1. Clone the repository  
-2. Add Firebase config files (`google-services.json` / `GoogleService-Info.plist`)  
-3. Enable **Authentication**, **Firestore**, and **Storage** in Firebase console  
-4. Install dependencies:
-   ```bash
-   flutter pub get
